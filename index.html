@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sônia Hermoza Padaria Artesanal | Caxias do Sul</title>
+<meta name="description" content="Croissants, folhados, bolos e café na Av. Itália, em Caxias do Sul. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;700;800&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#0c343b;--porta:#1b6a75;--rosa:#c92a5b;--rosa-esc:#a81e49;--rosa-cl:#f6d3dc;--creme:#fbf3e6;--areia:#efe1cb;--mata:#243f2e;--tinta:#1d2a2c;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Mukta,system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--tinta);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Rokkitt,Georgia,serif;line-height:1.02;font-weight:800;letter-spacing:-.01em}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 var(--m)}
+.sec{padding:76px 0}
+.rot{font:700 13px/1 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:4px;font:700 17px Mukta,sans-serif;text-decoration:none;background:var(--rosa);color:#fff;border:2px solid var(--rosa);cursor:pointer}
+.btn.vaz{background:transparent;color:var(--creme);border-color:var(--creme)}
+/* barra */
+.bar{background:var(--noite);color:var(--creme);position:sticky;top:0;z-index:20;border-bottom:3px solid var(--rosa)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
+.logo{font:800 22px Rokkitt,serif;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font:500 11px Mukta;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.bar .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* topo */
+.topo{background:var(--noite);color:var(--creme);overflow:hidden}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{position:relative;aspect-ratio:4/4.4;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.topo .txt{padding:36px var(--m) 56px}
+.topo h1{font-size:clamp(46px,13vw,80px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:#ff8fae}
+.topo p{font-size:19px;max-width:30em;opacity:.92;margin-bottom:26px}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+/* faixa */
+.faixa{background:var(--rosa);color:#fff;text-align:center;padding:16px var(--m);font:700 18px/1.3 Mukta}
+.faixa b{font:800 26px Rokkitt;margin-right:6px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(38px,9.5vw,60px);margin-bottom:14px}
+.vit .intro{max-width:32em;margin-bottom:36px;color:#4a5a5c}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:3px solid var(--porta);box-shadow:8px 8px 0 var(--porta);display:flex;flex-direction:column;min-width:0;position:relative}
+.card::after{content:"";position:absolute;right:14px;top:14px;width:14px;height:14px;border-radius:50%;background:var(--rosa);box-shadow:0 0 0 3px #fff;z-index:2}
+.card .pic{aspect-ratio:4/3.4;overflow:hidden;background:var(--areia)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:30px}
+.card p{color:#4a5a5c;font-size:17px;flex:1}
+.card .btn{margin-top:10px;min-height:48px;font-size:16px}
+/* casa */
+.casa{background:var(--porta);color:var(--creme)}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.casa .pic{aspect-ratio:3/4;overflow:hidden}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa .fts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.casa .fts .pic{aspect-ratio:3/4}
+.casa .rot{color:var(--rosa-cl)}
+.casa p{margin-bottom:14px;opacity:.95}
+/* frase */
+.frase{background:var(--mata);color:var(--creme);padding:88px 0;text-align:left}
+.frase p{font:800 clamp(38px,10.5vw,84px)/1.04 Rokkitt,serif;max-width:14em}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:30px}
+.gal .gr .pic{overflow:hidden;aspect-ratio:1/1.15;background:var(--areia)}
+.gal .gr .pic:nth-child(4n+2),.gal .gr .pic:nth-child(4n+3){aspect-ratio:1/1.5}
+.gal .gr .pic img{width:100%;height:100%;object-fit:cover}
+/* dep */
+.dep{background:var(--noite);color:var(--creme)}
+.dep .rot{color:#ff8fae}
+.dep ul{list-style:none;padding:0;display:grid;gap:22px;margin-top:30px}
+.dep li{border:2px solid rgba(251,243,230,.35);padding:26px 24px}
+.dep blockquote{font:500 20px/1.5 Mukta;margin-bottom:16px;white-space:pre-line}
+.dep cite{font:700 15px Mukta;font-style:normal;letter-spacing:.06em;color:#ff8fae}
+.dep .est{color:#ffc857;letter-spacing:.2em;font-size:18px;margin-bottom:10px}
+/* pedido */
+.ped{background:var(--rosa-cl)}
+.ped form{background:var(--creme);border:3px solid var(--noite);padding:26px 22px;margin-top:28px;max-width:640px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+.ped legend{font:800 26px Rokkitt;margin-bottom:12px}
+.ped label{font-weight:500}
+.ped fieldset label{display:flex;align-items:center;padding:10px 16px;border:2px solid var(--porta);background:#fff;color:var(--noite)}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--porta);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--porta);padding:10px 14px;font:500 17px Mukta;background:#fff;margin:8px 0 18px;border-radius:0}
+.ped [data-msg]{background:var(--areia);padding:14px 16px;font-size:16px;margin-bottom:18px;border-left:5px solid var(--rosa)}
+.ped .btn{width:100%}
+/* duvidas */
+.duv .l{margin-top:26px;max-width:760px}
+.duv details{border-top:2px solid var(--noite)}
+.duv details:last-child{border-bottom:2px solid var(--noite)}
+.duv summary{font:800 23px/1.15 Rokkitt;padding:14px 0}
+.duv details p{padding:0 0 20px;color:#3d4b4d;max-width:36em}
+/* horario */
+.hor{background:var(--mata);color:var(--creme);padding-bottom:calc(76px + 88px)}
+.hor .rot{color:var(--rosa-cl)}
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;margin-top:20px}
+.hor table{border-collapse:collapse;width:100%;max-width:420px}
+.hor td{padding:10px 0;border-bottom:1px solid rgba(251,243,230,.25)}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor address{font-style:normal;font-size:20px;margin-bottom:22px}
+.hor .bt{display:flex;flex-wrap:wrap;gap:12px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:760px){
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+ .gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hor .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .dep ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fixo{display:none}
+ .hor{padding-bottom:76px}
+}
+@media(min-width:1000px){
+ .topo .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px}
+ .topo .txt{padding:80px 56px 80px max(var(--m),calc((100vw - 1160px)/2 + var(--m)));align-self:center}
+ .topo .foto{order:2;aspect-ratio:auto;min-height:640px}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="logo" href="#topo">Sônia Hermoza<small>Padaria Artesanal</small></a>
+ <a class="btn" data-btn data-botao-topo href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a>
+</div></header>
+
+<section class="topo" id="topo"><div class="grid">
+ <div class="foto"><img src="img/hero.jpg" alt="Bandeja com croissant e folhados com açúcar de confeiteiro" width="1200" height="1600" fetchpriority="high"></div>
+ <div class="txt">
+  <span class="rot" data-abre="0" style="color:#ff8fae">Caxias do Sul · Av. Itália, 315</span>
+  <h1 data-abre="1">Padaria artesanal com <em>jardim de rosas</em></h1>
+  <p data-abre="2">Croissants, folhados, bolos e café, num salão de tijolo branco e plantas. Escolha o que quer e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a class="btn" data-btn href="#vitrine">Ver o que tem</a><a class="btn vaz" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+ </div>
+</div></section>
+
+<div class="faixa"><b>4,5</b> nota no Google · 499 avaliações · de segunda a sábado</div>
+
+<section class="sec vit" id="vitrine"><div class="wrap">
+ <span class="rot" style="color:var(--rosa-esc)">A vitrine</span>
+ <h2>O que você encontra</h2>
+ <p class="intro">Toque em pedir e a mensagem já vai pronta no WhatsApp; os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/fl-croissant.jpg" alt="Croissant dourado" width="1200" height="675"></div><div class="in"><h3>Croissant</h3><p>Massa folhada dourada, com as camadas bem marcadas. Está entre os mais elogiados nas avaliações do Google.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Croissant.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir croissant</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/creme.jpg" alt="Folhado em espiral com creme" width="460" height="420"></div><div class="in"><h3>Folhado de creme</h3><p>Massa folhada em espiral com recheio cremoso e açúcar de confeiteiro por cima.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Folhado%20de%20creme.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir folhado</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/fl-folhado.jpg" alt="Folhado com açúcar de confeiteiro" width="900" height="1200"></div><div class="in"><h3>Folhado com açúcar</h3><p>Massa folhada brilhante e dourada, polvilhada com açúcar de confeiteiro.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Folhado%20com%20a%C3%A7%C3%BAcar.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir folhado</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/fl-cafe.jpg" alt="Café com leite com desenho na espuma" width="900" height="1200"></div><div class="in"><h3>Café</h3><p>Café com leite com desenho na espuma, na xícara com pires. Cliente no Google escreveu que o café é delicioso.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir café</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/bolo.jpg" alt="Fatia de bolo de camadas com morangos" width="380" height="340"></div><div class="in"><h3>Bolo de camadas</h3><p>Fatia com camadas de massa escura, creme e morangos.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20de%20camadas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir bolo</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img loading="lazy" src="img/prato.jpg" alt="Torrada com ovo pochê e folhas" width="480" height="360"></div><div class="in"><h3>Torrada com ovo</h3><p>Ovo pochê sobre torrada, com folhas verdes e fatias de frios. Vem com café ao lado, na mesa verde.</p><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torrada%20com%20ovo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir torrada</a></div></article>
+ </div>
+</div></section>
+
+<section class="sec casa" id="casa"><div class="wrap"><div class="g">
+ <div data-entra="foto"><div class="pic"><img loading="lazy" src="img/fachada.jpg" alt="Entrada da padaria com roseiras e letreiro" width="1200" height="1600"></div></div>
+ <div>
+  <span class="rot">A casa</span>
+  <h2>Porta com rosas na frente</h2>
+  <p>A padaria fica na Av. Itália, 315, no São Pelegrino. Na entrada, um jardim de roseiras; lá dentro, parede de tijolo branco, prateleiras com objetos, plantas e mesas de madeira.</p>
+  <p>Nas avaliações, quem foi conta de um ambiente interno e externo, com um espaço nos fundos cheio de árvores.</p>
+  <div class="fts"><div class="pic"><img loading="lazy" src="img/salao.jpg" alt="Salão com prateleiras e plantas" width="1200" height="1600"></div><div class="pic"><img loading="lazy" src="img/entrada.jpg" alt="Armário azul e piso de ladrilho hexagonal" width="1400" height="1867"></div></div>
+ </div>
+</div></div></section>
+
+<section class="frase"><div class="wrap"><p data-palavras>Folhado dourado, café com leite e uma mesa verde esperando por você.</p></div></section>
+
+<section class="sec gal"><div class="wrap">
+ <span class="rot" style="color:var(--rosa-esc)">Galeria</span>
+ <h2>Um pouco do dia a dia</h2>
+ <div class="gr">
+  <div class="pic"><img loading="lazy" src="img/bolinho.jpg" alt="Folhado em espiral com açúcar" width="340" height="320"></div>
+  <div class="pic"><img loading="lazy" src="img/rosas.jpg" alt="Roseiras na entrada" width="700" height="900"></div>
+  <div class="pic"><img loading="lazy" src="img/mesa.jpg" alt="Café, pão e prato na mesa verde" width="800" height="1280"></div>
+  <div class="pic"><img loading="lazy" src="img/vitrine.jpg" alt="Vitrine com tortas e doces" width="1100" height="767"></div>
+  <div class="pic"><img loading="lazy" src="img/balcao.jpg" alt="Balcão com letreiro e vitrine de doces" width="1400" height="1867"></div>
+  <div class="pic"><img loading="lazy" src="img/acucar.jpg" alt="Folhado com açúcar e recheio vermelho na lateral" width="440" height="400"></div>
+ </div>
+</div></section>
+
+<section class="sec dep"><div class="wrap">
+ <span class="rot">No Google</span>
+ <h2>Quem deu 5 estrelas</h2>
+ <ul>
+  <li><div class="est" aria-hidden="true">★★★★★</div><blockquote>Lugar muito acolhedor, com ambiente interno e externo, as atendentes são muito queridas e atenciosas. Sem contar que o café é delicioso!!! Com certeza voltarei 😊</blockquote><cite>Amanda C., no Google</cite></li>
+  <li><div class="est" aria-hidden="true">★★★★★</div><blockquote>Sou fã e cliente de carteirinha. Atendimento excelente e as delícias da Sônia, nem se fale!!! Recomendo provar os croissants, que ao meu ver são os mais gostosos da cidade. Os pães com fermentação natural são algooo! Dica: nos primeiros domingos do mês, eles preparam café da manhã especial (somente com reserva).</blockquote><cite>Roberta B., no Google</cite></li>
+  <li><div class="est" aria-hidden="true">★★★★★</div><blockquote>Lugar muito agradável. Fomos em um sábado a tarde e estava super tranquilo. Os cafés estavam na temperatura ideal e super saborosos. A tortinha de maçã estava divina.. com massa de farinha de amêndoas e um leve toque cítrico no recheio, fizeram com que o sabor fosse docemente sutil. Eles tem um ambiente nos fundos muito arborizado, uma sensação de paz em meio a cidade.
+Compramos alguns pães para provarmos.. todos deliciosos.. mas o pão de abóbora (recomendação da atendente) é simplesmente maravilhoso! O melhor pão de abóbora que já comi. Recomendo fortemente que experimentem! Voltaremos com certeza.</blockquote><cite>Jéssica O., no Google</cite></li>
+ </ul>
+</div></section>
+
+<section class="sec ped" id="pedido"><div class="wrap">
+ <span class="rot" style="color:var(--rosa-esc)">Pedido</span>
+ <h2>Monte o seu pedido</h2>
+ <p>Marque o que quer. A mensagem se escreve sozinha e você só envia.</p>
+ <form data-pedido="5554991550722" data-oi="Oi, Sônia Hermoza! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="croissant" checked>Croissant</label>
+   <label><input type="checkbox" value="folhado de creme">Folhado de creme</label>
+   <label><input type="checkbox" value="folhado com açúcar">Folhado com açúcar</label>
+   <label><input type="checkbox" value="café">Café</label>
+   <label><input type="checkbox" value="bolo de camadas">Bolo de camadas</label>
+   <label><input type="checkbox" value="torrada com ovo">Torrada com ovo</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Sônia Hermoza! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="sec duv"><div class="wrap">
+ <span class="rot" style="color:var(--rosa-esc)">Dúvidas</span>
+ <h2>Perguntas rápidas</h2>
+ <div class="l">
+  <details><summary>Como faço meu pedido?</summary><p>Marque os itens acima e envie a mensagem pelo WhatsApp, ou toque em pedir em qualquer item da vitrine.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+  <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h às 19h; sábado, das 8h às 14h. Domingo fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>Av. Itália, 315, no São Pelegrino, em Caxias do Sul. Na frente tem um jardim de roseiras.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Posso encomendar para outro dia?</summary><p>Pergunte no WhatsApp.</p></details>
+ </div>
+</div></section>
+
+<section class="sec hor" id="horario"><div class="wrap">
+ <span class="rot">Venha</span>
+ <h2>Horário e endereço</h2>
+ <div class="g">
+  <div><address>Av. Itália, 315<br>São Pelegrino, Caxias do Sul - RS<br>CEP 95010-040</address><div class="bt"><a class="btn" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn vaz" data-btn href="https://maps.google.com/?cid=879827791523623638" target="_blank" rel="noopener">Ver no mapa</a></div></div>
+  <table><tbody>
+   <tr><td>Segunda a sexta</td><td>8h às 19h</td></tr>
+   <tr><td>Sábado</td><td>8h às 14h</td></tr>
+   <tr><td>Domingo</td><td>Fechado</td></tr>
+  </tbody></table>
+ </div>
+</div></section>
+
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5554991550722?text=Oi%2C%20S%C3%B4nia%20Hermoza%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
